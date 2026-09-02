@@ -5,7 +5,7 @@
 
 // --- WI-FI CREDENTIALS ---
 const char* ssid = "Asus_2G";
-const char* password = "Binomial123@";
+const char* password = "*****";
 
 // --- PIN CONFIGURATION ---
 #define DHTPIN 23       
